@@ -1,300 +1,245 @@
-<!DOCTYPE HTML>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <title>Jonny McIntosh - Philosophical Logic</title>
-    <link rel="stylesheet" href="/stylesheet.css">
-
-    <!-- you don't need to keep this, but it's cool for stats! -->
-    <meta name="generator" content="Nanoc 4.11.2">
-  </head>
-  <body>
-    <div id="main">	
-      <p><a name="top"></a></p>
-
-<h1 id="philosophical-logic">Philosophical Logic</h1>
-
-<p>The textbook for the course is Ted Sider’s <em>Logic for Philosophy</em> (OUP, 2010), and tutorials will be based on James Studd’s logic exercises and philosophy tasks. You can find these on the course <a href="https://canvas.ox.ac.uk/courses/77245/pages/127-philosophical-logic-ht21/">Canvas page</a>. There are also Faculty lectures for the course, given in Hilary Term. <em>It is essential that you attend these.</em> Lecture slides and notes are on the Canvas page; previous years’ can be found <a href="https://jamesstudd.net/phillogic-ht20/">here</a>.</p>
-
-<p>In weeks 4 to 8, you will be completing some philosophy tasks: short essays on philosophical issues relating to that week’s topic. For these, you will need to complete the <strong>TASK READING</strong> below. More introductory pieces are starred (*). There is also a small amount of <strong>FURTHER READING</strong>. This can be postponed until the vacation, and will help you deepen your understanding of the issues.</p>
-
-<p>Many of the readings are online, and all can be obtained from the college or other libraries in Oxford, but if you are struggling to get hold of anything, email me, as I have PDF copies of <em>nearly</em> everything.</p>
-
-<p><strong>PHILOSOPHY TASKS</strong></p>
-
-<ol>
-  <li><a href="#mpl">Modal Propositional Logic</a></li>
-  <li><a href="#sol">Second-Order Logic</a></li>
-  <li><a href="#qml">Quantified Modal Logic</a></li>
-  <li><a href="#2d">Two-Dimensional Modal Logic</a></li>
-  <li><a href="#counterfactuals">Counterfactuals</a></li>
-</ol>
-
-<h2 id="philosophy-tasks">PHILOSOPHY TASKS</h2>
-
-<div style="page-break-after: always;"></div>
-
-<p><a name="mpl"></a></p>
-
-<h2 id="modal-propositional-logic">1. MODAL PROPOSITIONAL LOGIC</h2>
-
-<p></p>
-
-<h4 id="task-reading">TASK READING</h4>
-
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philosophical Logic reading list &middot; Jonny McIntosh</title>
+<style>
+:root { --bg:#fbf9f4; --fg:#1d1c1a; --mute:#6d675d; --rule:#ddd6c8; --accent:#7a1f2b; --tint:#f1ece0; }
+@media (prefers-color-scheme: dark) { :root { --bg:#17161a; --fg:#e8e4da; --mute:#9d978b; --rule:#34323a; --accent:#e08a93; --tint:#212026; } }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+body { margin:0; background:var(--bg); color:var(--fg); line-height:1.6; font-size:1.05rem;
+  font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; }
+a { color:var(--accent); text-underline-offset:.15em; text-decoration-thickness:1px; }
+.wrap { max-width:68rem; margin:0 auto; padding:1.5rem 1.25rem 4rem; }
+.top { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.5rem; border-bottom:1px solid var(--rule);
+  padding-bottom:.9rem; font-variant:small-caps; letter-spacing:.06em; color:var(--mute); }
+.top a { color:inherit; text-decoration:none; } .top a:hover { color:var(--accent); }
+.menu { position:relative; margin:0; border:0; } .menu summary { padding:0; color:inherit; list-style:none; letter-spacing:.06em; font-weight:400; }
+.menu summary::-webkit-details-marker { display:none; } .menu summary::after { content:" \25BE"; }
+.menu[open] summary, .menu summary:hover { color:var(--accent); }
+.menu ul { position:absolute; right:0; top:2rem; z-index:5; margin:0; padding:.4rem 0; list-style:none; min-width:17rem;
+  background:var(--bg); border:1px solid var(--rule); box-shadow:0 8px 24px rgba(0,0,0,.14); font-variant:normal; letter-spacing:0; }
+.menu li a { display:block; padding:.4rem 1rem; color:var(--fg); } .menu li a:hover { background:var(--tint); color:var(--accent); }
+.menu li a b { display:inline-block; width:2.4rem; font-weight:400; color:var(--mute); font-variant-numeric:oldstyle-nums; }
+.menu li a[aria-current] { background:var(--tint); }
+.menu .soon { display:block; padding:.4rem 1rem; color:var(--mute); opacity:.65; cursor:default; }
+.menu .soon b { display:inline-block; width:2.4rem; font-weight:400; font-variant-numeric:oldstyle-nums; }
+h1 { font-size:clamp(2rem,5vw,3.2rem); line-height:1.1; margin:2.2rem 0 .3rem; font-weight:600; letter-spacing:-.01em; }
+.sub { color:var(--mute); margin:0 0 2rem; font-style:italic; }
+.grid { display:grid; grid-template-columns:14rem minmax(0,1fr); gap:3rem; }
+nav { position:sticky; top:1.5rem; align-self:start; font-size:.95rem; }
+nav h2 { font-size:.8rem; font-variant:small-caps; letter-spacing:.1em; color:var(--mute); margin:0 0 .5rem; font-weight:400; }
+nav ol { margin:0; padding:0; list-style:none; } nav li { margin:.1rem 0; }
+nav a { display:block; padding:.25rem .6rem; border-left:2px solid var(--rule); text-decoration:none; color:var(--fg); }
+nav a:hover { border-color:var(--accent); color:var(--accent); }
+main { max-width:42rem; }
+.plan { border-bottom:1px solid var(--rule); padding-bottom:1rem; }
+section { margin-top:3rem; }
+.policy { background:var(--tint); padding:1.2rem 1.5rem; margin-top:2rem; font-size:.97rem; }
+.policy h2 { font-size:1.2rem; }
+.key { margin:-.2rem 0 .6rem; font-size:.88rem; color:var(--mute); font-style:italic; }
+h2 { font-size:1.7rem; margin:0 0 .8rem; font-weight:600; display:flex; gap:.8rem; align-items:baseline; }
+h2 span { color:var(--accent); font-variant-numeric:oldstyle-nums; min-width:1.4rem; }
+h3 { font-size:.85rem; font-variant:small-caps; letter-spacing:.1em; color:var(--mute); margin:1.8rem 0 .5rem; font-weight:600; }
+section > ol { background:var(--tint); border-left:3px solid var(--accent); margin:.6rem 0; padding:.8rem 1rem .8rem 2.4rem; }
+section > ol li { margin:.5rem 0; }
+div[style*="text-indent"] { font-size:.97rem; }
+div[style*="text-indent"] p { margin:.5rem 0 !important; }
+details { margin-top:1.8rem; border-top:1px solid var(--rule); }
+summary { cursor:pointer; padding:.7rem 0; font-variant:small-caps; letter-spacing:.1em; font-weight:600; color:var(--mute); }
+summary:hover { color:var(--accent); }
+footer { margin-top:4rem; border-top:1px solid var(--rule); padding-top:1rem; color:var(--mute); font-size:.9rem; }
+@media (max-width:860px) { .grid { grid-template-columns:1fr; gap:1rem; } nav { position:static; }
+  nav ol { columns:2; } }
+@media print { nav, .top { display:none; } .grid { display:block; } body { background:#fff; color:#000; font-size:10.5pt; }
+  section { break-before:page; } a { color:inherit; } }
+</style></head>
+<body><div class="wrap">
+<header class="top"><a href="/">Jonny McIntosh</a>
+<details class="menu"><summary>Reading lists</summary><ul><li><span class="soon" aria-disabled="true"><b>101</b> Early Modern Philosophy</span></li><li><a href="/syllabuses/102/"><b>102</b> Knowledge &amp; Reality</a></li><li><a href="/syllabuses/103/"><b>103</b> Ethics</a></li><li><a href="/syllabuses/104/"><b>104</b> Philosophy of Mind</a></li><li><a href="/syllabuses/108/"><b>108</b> Philosophy of Logic and Language</a></li><li><span class="soon" aria-disabled="true"><b>122</b> Philosophy of Mathematics</span></li><li><span class="soon" aria-disabled="true"><b>125</b> Philosophy of Cognitive Science</span></li><li><a href="/syllabuses/127/" aria-current="page"><b>127</b> Philosophical Logic</a></li></ul></details></header>
+<h1>Philosophical Logic</h1>
+<p class="sub">Essay questions and reading lists &middot; Hilary Term 2027 &middot; last updated 18 December 2026</p>
+<div class="grid">
+<nav><h2>Topics</h2><ol>
+<li><a href="#topic-1">Metaphysical Necessity</a></li>
+<li><a href="#topic-2">Second-Order Logic</a></li>
+<li><a href="#topic-3">Necessitism and Contingentism</a></li>
+<li><a href="#topic-4">The Contingent A Priori</a></li>
+<li><a href="#topic-5">Conditionals</a></li>
+</ol></nav>
+<main>
+<div class="plan"><p>We’ll cover eight topics, discussing your solutions to James Studd’s logic exercises and philosophy tasks. You can find these on the course Canvas page. There are also Faculty lectures for the course, given in Hilary Term. <em>It is essential that you attend these.</em> Lecture slides and notes are also on the Canvas page.</p>
+<p>The textbook for the course is Ted Sider’s <em>Logic for Philosophy</em> (OUP, 2010). You should make sure that you have your own <em>physical</em> copy of this. (There is a PDF floating around of a preprint version, but I think the pagination and possibly even content of that differs in important ways from the published version.)</p>
+<p>In weeks 4 to 8, you will be completing some philosophy tasks: short essays on philosophical issues relating to that week’s topic. In completing these, you should read the <strong>Core Reading</strong> below. I have also some <strong>Introductory Reading</strong>, which you might find useful as initial orientation, and a small amount of <strong>Further Reading</strong>. The latter can be postponed until the vacation, but will help you deepen your understanding of the issues.</p>
+<p>Many of the readings are online, and all can be obtained from the college or other libraries in Oxford, but if you are struggling to get hold of anything, email me, as I have PDF copies of <em>nearly</em> everything.</p>
+</div>
+<section class="policy"><h2>Policy on AI</h2><p>The situation with AI is evolving very rapidly. I’m interested in the issues it raises, both philosophically and pedagogically. Used appropriately, it can be an incredibly helpful tool. I’m using it increasingly in putting together materials like this reading list. Used <em>in</em>appropriately, to write your essays, say, it may lead to you committing plagiarism, a serious disciplinary matter, and wasting away your time here failing to learn anything. Most students know the difference, and recognise there is no point using AI to take shortcuts when they are going to sit an exam in which they won’t be able to use it anyway. But <u>you</u> may not be sure what’s permissible and what isn’t, never mind what’s helpful and what isn’t. If you use AI in your work, include a short summary of how you use it. We can then talk about it.</p>
+<p>I have used generative AI in producing this and other reading lists as a research, editorial, and general brainstorming tool, both for “grunt work” like HTML coding and copy-editing and more intellectually in helping me hone ideas and sharpen prose. It has vastly improved, but it still makes mistakes, and I often have to reject and correct its outputs. Some of the wording that it generates, e.g. in suggesting reformulations of my prose, inevitably makes it into the final text. I review everything that it produces, however, and make the final decisions about the content that I use. <strong>Responsibility for the final document, including any remaining errors, is mine.</strong></p>
+<p>Generative AI is much better at these tasks than it was, and it is improving all the time. That brings opportunities, but also dangers. AI has been useful to me in writing these reading lists partly because I am a philosopher and know the literature well: I’m therefore able to make informed judgements about when it goes astray and when it doesn’t. If you use it to avoid having to acquire those skills for yourself, e.g. by getting it to write your essays, you will be missing out on precisely the thing you are here for. Relatedly, watch out when using AI to understand difficult texts. The difficulty of a text is sometimes part of the point of reading it. Reading instead an imperfect and possibly mistaken AI summary of that text defeats that purpose, and deprives you of an opportunity to pick up another of those skills that you are here to acquire. <strong>If you are worried about this, or want to find out more, please do not hesitate to ask me.</strong></p>
+</section>
+<section id="topic-1"><h2><span>1</span>Metaphysical Necessity</h2>
+<h3>Core Reading</h3><p>Plantinga (1974) introduces the notion of metaphysical necessity and distinguishes it from other kinds of necessity. Salmon (1989) challenges the conventional assumption that S5 is the correct logic of metaphysical modality, examining and criticising the standard arguments for S4 and S5 and defending a substantially weaker modal logic. Williamson (2013) develops a different challenge concerning the logic of possibility, responding to paradoxes involving identity across possible worlds and arguing that they give little reason to reject S4.</p>
 <div style="padding-left: 1em; text-indent: -1em;">
+<p class="bibliography" style="margin-bottom:0;">
+Plantinga, Alvin (1974) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022156161107026"><i>The Nature of Necessity</i></a> (OUP), Ch. 1.
+</p>
+<p class="bibliography" style="margin-bottom:0;">
+★Nathan Salmon (1989) ‘<a href="http://www.jstor.org/stable/2185369">The Logic of What Might have Been</a>’ in <i>The Philosophical Review</i> <b>98</b>(1), pp. 3–34.
+</p>
+<p class="last">
+Tim Williamson (2013) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/1h8il1q/cdi_nii_cinii_1970023484839180943"><i>Identity and Discrimination</i>, revised and updated ed.</a> (Wiley-Blackwell), Ch. 8.
+</p>
+</div>
+<p>(★ = compulsory.)</p>
 
+<h3>Introductory Reading</h3><p class="key">An asterisk (*) marks an introductory reading.</p><p>Hale (2021) surveys the principal arguments for and against S5 as the logic of metaphysical modality. He considers the motivations for the characteristic principles of S4 and S5, as well as challenges to them, and examines how different conceptions of metaphysical necessity bear on the debate.</p>
+<div style="padding-left: 1em; text-indent: -1em;">
+<p class="last">
+*Bob Hale (2021) ‘The Logic of Metaphysical Modality’ in Otávio Bueno and Scott Shalkowski, eds. <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991025287878507026"><i>The Routledge Handbook of Modality</i></a> (Routledge).
+</p>
+</div>
+
+<details><summary>Further Reading</summary><p>Dummett (1993) challenges the assumption that the relation of accessibility between possible worlds must have the formal properties required by S5, using the possibility of unicorns to bring out the difficulties. Williamson’s (2016) discussion of modal science places metaphysical modality in the wider context of objective modalities, including physical and practical possibility.</p>
+<div style="padding-left: 1em; text-indent: -1em;">
+<p class="bibliography" style="margin-bottom:0;">
+Michael Dummett (1993) ‘<a href="http://www.oxfordscholarship.com/view/10.1093/0198236212.001.0001/acprof-9780198236214-chapter-14">Could There Be Unicorns?</a>’ in his <i>The Seas of Language</i> (OUP).
+</p>
+<p class="last">
+Tim Williamson (2016) ‘<a href="https://doi.org/10.1080/00455091.2016.1205851">Modal Science</a>’ in <i>Canadian Journal of Philosophy</i> <b>46</b>(4/5), pp. 453–92. Sections 1 and 2.
+</p>
+</div>
+</details>
+</section>
+<section id="topic-2"><h2><span>2</span>Second-Order Logic</h2>
+<h3>Core Reading</h3><p>Quine (1986), first published in 1970, offers a critique of second-order logic, arguing that its apparent quantification over properties or predicates disguises an underlying commitment to sets, and that it is therefore better understood as set theory than as logic. Boolos (1975) challenges Quine’s arguments, defending the logical status of second-order quantification and proposing that it can be understood in terms of plural rather than singular quantification. Their readings introduce the central dispute over the status of second-order logic.</p>
+<div style="padding-left: 1em; text-indent: -1em;">
+<p class="bibliography" style="margin-bottom:0;">
+W. V. O. Quine (1986) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022198749207026"><i>Philosophy of Logic</i>, 2nd ed.</a> (Harvard UP), pp. 61–70.
+</p>
+<p class="last">
+★George Boolos (1975) ‘<a href="http://www.jstor.org/stable/2025179">On Second-Order Logic</a>’ in <i>Journal of Philosophy</i> <b>72</b>(16), pp. 509–527.
+</p>
+</div>
+<p>(★ = compulsory.)</p>
+
+<h3>Introductory Reading</h3><p class="key">An asterisk (*) marks an introductory reading.</p><p>Linnebo (2011) introduces higher-order logic and considers its expressive power and mathematical applications, as well as the philosophical questions raised by its interpretation. He discusses the debate over whether second-order quantification should be understood as quantification over properties or sets, or whether it can instead be given a plural interpretation.</p>
+<div style="padding-left: 1em; text-indent: -1em;">
 <p>
-*Bob Hale (2021) ‘The Logic of Metaphysical Modality’ in Otávio Bueno and Scott Shalkowski, eds. <a href="http://solo.bodleian.ox.ac.uk/permalink/f/89vilt/oxfaleph022333250"><i>The Routledge Handbook of Modality</i></a> (Routledge).
+*Øystein Linnebo (2011) ‘Higher-Order Logic’, §5, in Leon Horsten and Richard Pettigrew, eds. <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022192166607026"><i>The Continuum Companion to Philosophical Logic</i></a> (Continuum).
 </p>
-
-<p class="bibliography" style="margin-bottom:0;">
-Nathan Salmon (1989) ‘<a href="http://www.jstor.org/stable/2185369">The Logic of What Might have Been</a>’ in <i>The Philosophical Review</i> <b>98</b>(1), pp. 3–34.  
-</p>
-
-<p class="last">
-Tim Williamson (2013) <a href="http://solo.bodleian.ox.ac.uk/permalink/f/n28kah/oxfaleph000930704"><i>Identity and Discrimination</i>, revised and updated ed.</a> (Wiley-Blackwell), Ch. 8.
-</p>
-
 </div>
 
-<!--
-<p class="last">
-Tim Williamson (2013) <a href="http://doi.org/10.1093/acprof:oso/9780199552078.001.0001"><i>Modal Logic as Metaphysics</i></a> (OUP), §§3.1–3.3.  
-</p>
--->
-
-<h4 id="further-reading">FURTHER READING</h4>
-
+<details><summary>Further Reading</summary><p>Shapiro (2005) provides a systematic introduction to higher-order logic, its syntax, semantics and deductive systems, and discusses the principal arguments for and against its status as logic. Jané (2005) offers a critical examination of standard second-order logic, arguing that its notion of logical consequence fails to satisfy important requirements of formality and non-interference, and that it incorporates substantial set-theoretical content.</p>
 <div style="padding-left: 1em; text-indent: -1em;">
-
-<p></p>
-
-<p class="bibliography" style="margin-bottom:0;">
-Michael Dummett (1993) ‘<a href="http://www.oxfordscholarship.com/view/10.1093/0198236212.001.0001/acprof-9780198236214-chapter-14">Could There Be Unicorns?</a>’ in his <i>The Seas of Language</i> (OUP).   
-</p>
-
-<p class="last">
-Tim Williamson (2016) ‘<a href="https://doi.org/10.1080/00455091.2016.1205851">Modal Science</a>’ in <i>Canadian Journal of Philosophy</i> <b>46</b>(4/5), pp. 453–92. Sections 1 and 2.
-</p>
-
-</div>
-
-<div style="page-break-after: always;"></div>
-
-<p><a name="sol"></a></p>
-
-<h2 id="second-order-logic">2. SECOND-ORDER LOGIC</h2>
-
-<p></p>
-
-<h4 id="task-reading-1">TASK READING</h4>
-
-<div style="padding-left: 1em; text-indent: -1em;">
-
 <p>
-*Øystein Linnebo (2011) ‘Higher-Order Logic’, §5, in Leon Horsten and Richard Pettigrew, eds. <a href="http://solo.bodleian.ox.ac.uk/permalink/f/n28kah/oxfaleph021852536"><i>The Continuum Companion to Philosophical Logic</i></a> (Continuum).
 </p>
-
 <p class="bibliography" style="margin-bottom:0;">
-W. V. O. Quine (1986) <a href="http://solo.bodleian.ox.ac.uk/permalink/f/n28kah/oxfaleph020567048"><i>Philosophy of Logic</i>, 2nd ed.</a> (Harvard UP), pp. 61–70.  
+Stewart Shapiro (2005) ‘Higher-Order Logic’ in Stewart Shapiro, ed. <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022165867907026"><i>The Oxford Handbook of Philosophy of Mathematics and Logic</i></a> (OUP).
 </p>
-
 <p class="last">
-George Boolos (1975) ‘<a href="http://www.jstor.org/stable/2025179">On Second-Order Logic</a>’ in <i>Journal of Philosophy</i> <b>72</b>(16), pp. 509–527.  
+Ignacio Jané (2005) ‘Higher-Order Logic Reconsidered’ in Stewart Shapiro, ed. <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022165867907026"><i>The Oxford Handbook of Philosophy of Mathematics and Logic</i></a> (OUP).
 </p>
-
 </div>
-
-<h4 id="further-reading-1">FURTHER READING</h4>
-
+</details>
+</section>
+<section id="topic-3"><h2><span>3</span>Necessitism and Contingentism</h2>
+<h3>Core Reading</h3><p>Williamson (1998) defends necessitism, the view that everything necessarily exists, and develops a theory of <em>bare possibilia</em> to accommodate the apparent possibility that things might not have existed. He argues that the Barcan Formula and its converse belong to the simplest and strongest satisfactory system of quantified modal logic. Hayaki (2006) challenges this approach, defending contingentism and arguing that attempts to accommodate the Barcan Formula and its converse through a distinction between existence and concreteness involve problematic ontological and formal commitments.</p>
 <div style="padding-left: 1em; text-indent: -1em;">
-
-<p></p>
-
 <p class="bibliography" style="margin-bottom:0;">
-Stewart Shapiro (2005) ‘Higher-Order Logic’ in Stewart Shapiro, ed. <a href="http://solo.bodleian.ox.ac.uk/permalink/f/n28kah/oxfaleph019447934"><i>The Oxford Handbook of Philosophy of Mathematics and Logic</i></a> (OUP).
+★Tim Williamson (1998) ‘<a href="http://www.jstor.org/stable/20012844">Bare Possibilia</a>’ in <i>Erkenntnis</i> <b>48</b>(2/3), pp. 257–273.
 </p>
-
 <p class="last">
-Ignacio Jané (2005) ‘Higher-Order Logic Reconsidered’ in Stewart Shapiro, ed. <a href="http://solo.bodleian.ox.ac.uk/permalink/f/n28kah/oxfaleph019447934"><i>The Oxford Handbook of Philosophy of Mathematics and Logic</i></a> (OUP).
+★Reina Hayaki (2006) ‘<a href="http://www.jstor.org/stable/20013380">Contingent Objects and the Barcan Formula</a>’ in <i>Erkenntnis</i> <b>64</b>(1), pp. 75–83.
 </p>
-
 </div>
+<p>(★ = compulsory.)</p>
 
-<!--
-Resnik, Michael D. ‘Second-Order Logic Still Wild’. Journal of Philosophy 85, no. 2 (February 1988): 75. https://doi.org/10.2307/2026993.
-
-Stewart Shapiro (1991) [*Foundations without Foundationalism*](https://ebookcentral.proquest.com/lib/oxford/detail.action?docID=3052867) (OUP), Chs. 4, 5 and 7.  
--->
-
-<div style="page-break-after: always;"></div>
-
-<p><a name="qml"></a></p>
-
-<h2 id="quantified-modal-logic">3. QUANTIFIED MODAL LOGIC</h2>
-
-<p></p>
-
-<h4 id="task-reading-2">TASK READING</h4>
-
+<h3>Introductory Reading</h3><p class="key">An asterisk (*) marks an introductory reading.</p><p>Bennett (2021) surveys the debate between actualism and possibilism, distinguishing it from the debate between necessitism and contingentism. She examines the different ways in which actualists have sought to accommodate modal claims about things that do not actually exist, and discusses Williamson’s suggestion that the more fundamental question concerns whether everything necessarily exists.</p>
 <div style="padding-left: 1em; text-indent: -1em;">
-
 <p>
-*Karen Bennett (2021) ‘Actualism’ in Otávio Bueno and Scott Shalkowski, eds. <a href="http://solo.bodleian.ox.ac.uk/permalink/f/89vilt/oxfaleph022333250"><i>The Routledge Handbook of Modality</i></a> (Routledge).
+*Karen Bennett (2021) ‘Actualism’ in Otávio Bueno and Scott Shalkowski, eds. <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991025287878507026"><i>The Routledge Handbook of Modality</i></a> (Routledge).
 </p>
-
-<p class="bibliography" style="margin-bottom:0;">
-Tim Williamson (1998) ‘<a href="http://www.jstor.org/stable/20012844">Bare Possibilia</a>’ in <i>Erkenntnis</i> <b>48</b>(2/3), pp. 257–273.  
-</p>
-
-<p class="last">
-Reina Hayaki (2006) ‘<a href="http://www.jstor.org/stable/20013380">Contingent Objects and the Barcan Formula</a>’ in <i>Erkenntnis</i> <b>64</b>(1), pp. 75–83.  
-</p>
-
 </div>
 
-<h4 id="further-reading-2">FURTHER READING</h4>
-
+<details><summary>Further Reading</summary><p>Sider (2009) raises a set-theoretical difficulty for Williamson’s theory of necessary existents: combined with plausible principles of recombination, it appears to imply the existence of too many individuals to form a set. Williamson (2013) develops his defence of necessitism in greater detail, discussing the historical origins and implications of the Barcan Formula and its converse, their relationship to possible-worlds semantics, and the metaphysical interpretation of quantification and predication.</p>
 <div style="padding-left: 1em; text-indent: -1em;">
-
-<p></p>
-
 <p class="bibliography" style="margin-bottom:0;">
-Ted Sider (2009) ‘<a href="http://www.jstor.org/stable/40607569">Williamson’s Many Necessary Existents</a>’ in <i>Analysis</i> <b>69</b>(2), pp. 250–258.  
+Ted Sider (2009) ‘<a href="http://www.jstor.org/stable/40607569">Williamson’s Many Necessary Existents</a>’ in <i>Analysis</i> <b>69</b>(2), pp. 250–258.
 </p>
-
 <p class="last">
-Tim Williamson (2013) <a href="http://solo.bodleian.ox.ac.uk/permalink/f/n28kah/oxfaleph019537882"><i>Modal Logic as Metaphysics</i></a> (OUP), Chs 1, 2.1-2, 3, 4.1.  
+Tim Williamson (2013) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022130252107026"><i>Modal Logic as Metaphysics</i></a> (OUP), Chs 1, 2.1-2, 3, 4.1.
 </p>
+</div>
+</details>
+</section>
+<section id="topic-4"><h2><span>4</span>The Contingent A Priori</h2>
+<h3>Core Reading</h3><p>Evans (1979) examines the apparent possibility of contingent a priori knowledge, using examples involving the introduction of names by description to explore the relationship between reference, necessity and apriority. He argues that such examples do not establish genuine cases of contingent a priori knowledge. Davies and Humberstone (1980) develop a formal framework distinguishing two notions of necessity, <em>superficial</em> and <em>deep</em> necessity. They use this distinction to explain how statements can appear contingent while being knowable a priori, and explore its implications for the relationship between necessity and apriority.</p>
+<div style="padding-left: 1em; text-indent: -1em;">
+<p class="bibliography" style="margin-bottom:0;">
+Gareth Evans (1979) ‘<a href="http://www.jstor.org/stable/27902586">Reference and Contingency</a>’ in <i>The Monist</i> <b>62</b>(2), pp. 161–89.
+</p>
+<p class="last">
+★Martin Davies and Lloyd Humberstone (1980) ‘<a href="http://www.jstor.org/stable/4319391">Two Notions of Necessity</a>’ in <i>Philosophical Studies</i> <b>38</b>(1), pp. 1–30.
+</p>
+</div>
+<p>(★ = compulsory.)</p>
 
+<h3>Introductory Reading</h3><p class="key">An asterisk (*) marks an introductory reading.</p><p>Schroeter (2010/21) surveys two-dimensional semantics, explaining its formal framework and its principal philosophical applications. These include attempts to explain the contingent a priori and the necessary a posteriori, and to reconcile the apparent dependence of reference on contingent facts about the world with the claim that certain truths are knowable a priori.</p>
+<div style="padding-left: 1em; text-indent: -1em;">
+<p class="last">
+*Laura Schroeter (2010/21) ‘<a href="https://plato.stanford.edu/archives/fall2021/entries/two-dimensional-semantics/">Two-Dimensional Semantics</a>’ in Edward N. Zalta, ed. <i>Stanford Encyclopedia of Philosophy</i> (Fall 2021 edition).
+</p>
 </div>
 
-<div style="page-break-after: always;"></div>
-
-<p><a name="2d"></a></p>
-
-<h2 id="two-dimensional-modal-logic">4. TWO-DIMENSIONAL MODAL LOGIC</h2>
-
-<p></p>
-
-<h4 id="task-reading-3">TASK READING</h4>
-
+<details><summary>Further Reading</summary><p>Davies (2004) revisits the two-dimensional framework developed with Humberstone, examining its relationship to Evans’s distinction between superficial and deep necessity and, in particular, the connection between apriority and deep necessity. Evans (2004) comments on an earlier draft of Davies and Humberstone’s paper raise questions about the interpretation of their formal framework, especially the introduction of the <em>Fixedly</em> operator and its implications for reference. Soames (2005) critically examines two-dimensional approaches to the necessary a posteriori and the contingent a priori, challenging their treatment of reference and the distinction between different kinds of necessity.</p>
 <div style="padding-left: 1em; text-indent: -1em;">
+<p class="bibliography" style="margin-bottom:0;">
+Martin Davies (2004) ‘<a href="https://doi.org/10.1023/B:PHIL.0000019544.39800.50">Reference, Contingency, and the Two-Dimensional Framework</a>’ in <em>Philosophical Studies</em> <b>118</b>(1/2), pp. 83–131.
+</p>
+<p class="bibliography" style="margin-bottom:0;">
+Gareth Evans (2004) ‘<a href="https://doi.org/10.1023/B:PHIL.0000019541.80901.AD">Comment on “Two Notions of Necessity”</a>’ in <em>Philosophical Studies</em> <b>118</b>(1/2), pp. 11–16.
+</p>
+<p class="bibliography" style="margin-bottom:0;">
+Scott Soames (2005) <em><a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022193926507026">Reference and Description: The Case Against Two-Dimensionalism</a></em> (Princeton UP), Ch. 6, pp. 106–30.
+</p>
+</div>
+</details>
+</section>
+<section id="topic-5"><h2><span>5</span>Conditionals</h2>
+<h3>Core Reading</h3><p>Lewis (1973) compares his possible-worlds account of counterfactuals with Stalnaker’s selection-function account, which assumes that there is a unique closest antecedent-world. He identifies the validity of Conditional Excluded Middle as a principal virtue of Stalnaker’s theory, but argues that its uniqueness assumption is implausible. Stalnaker (1984) develops his account further, defending Conditional Excluded Middle through an approach that accommodates indeterminacy in the selection of the closest antecedent-worlds.</p>
+<div style="padding-left: 1em; text-indent: -1em;">
+<p class="bibliography" style="margin-bottom:0;">
+★David Lewis (1973) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991027218846807026"><i>Counterfactuals</i></a> (Blackwell), §3.4.
+</p>
+<p class="last">
+★Robert Stalnaker (1984) <i>Inquiry</i> (Cambridge University Press), Ch. 7.
+</p>
+</div>
+<p>(★ = compulsory.)</p>
 
+<h3>Introductory Reading</h3><p class="key">An asterisk (*) marks an introductory reading.</p><p>Von Fintel (2012) surveys the semantics of subjunctive and counterfactual conditionals, distinguishing them from indicative conditionals and introducing the principal approaches to their interpretation. He discusses the role of possible worlds and similarity in determining the truth of counterfactuals, and the contrasting accounts developed by Lewis and Stalnaker.</p>
+<div style="padding-left: 1em; text-indent: -1em;">
 <p>
-*Steven T. Kuhn (2012) ‘Two-Dimensional Logic and Two-Dimensionalism in Philosophy’ in Delia Graff Fara and Gillian Russell, eds. <a href="http://solo.bodleian.ox.ac.uk/permalink/f/n28kah/oxfaleph001086175"><i>The Routledge Companion to Philosophy of Language</i></a> (Routledge).
+*Kai von Fintel (2012) ‘Subjunctive Conditionals’ in Delia Graff Fara and Gillian Russell, eds. <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022199500807026"><i>The Routledge Companion to Philosophy of Language</i></a> (Routledge).
 </p>
-
-<p class="bibliography" style="margin-bottom:0;">
-Gareth Evans (1979) ‘<a href="http://www.jstor.org/stable/27902586">Reference and Contingency</a>’ in <i>The Monist</i> <b>62</b>(2), pp. 161–89.  
-</p>
-
-<p class="last">
-Martin Davies and Lloyd Humberstone (1980) ‘<a href="http://www.jstor.org/stable/4319391">Two Notions of Necessity</a>’ in <i>Philosophical Studies</i> <b>38</b>(1), pp. 1–30.  
-</p>
-
 </div>
 
-<h4 id="further-reading-3">FURTHER READING</h4>
-
+<details><summary>Further Reading</summary><p>Swanson (2012) develops a version of Stalnaker’s approach that preserves the validity of Conditional Excluded Middle without assuming that there must always be a closest antecedent-world. Williamson (2020) offers a contrasting account of counterfactuals as contextually restricted strict conditionals, arguing that their logic is considerably closer to classical logic than is usually supposed. In particular, he defends the validity of principles such as transitivity, contraposition and strengthening the antecedent.</p>
 <div style="padding-left: 1em; text-indent: -1em;">
-
-<p></p>
-
 <p class="bibliography" style="margin-bottom:0;">
-Scott Soames (2005) <a href="http://solo.bodleian.ox.ac.uk/permalink/f/n28kah/oxfaleph020567554"><i>Reference and Description: The Case Against Two-Dimensionalism</i></a> (Princeton UP), Ch. 6.  
+Eric Swanson (2012) ‘<a href="https://doi.org/10.1111/j.1933-1592.2011.00507.x">Conditional Excluded Middle without the Limit Assumption</a>’ in <i>Philosophy and Phenomenological Research</i> <b>85</b>(2), pp. 301–21.
 </p>
-
 <p class="last">
-Christian Nimtz (2017) ‘Two-Dimensional Semantics’ in Bob Hale, Crispin Wright, and Alexander Miller, eds. <a href="http://solo.bodleian.ox.ac.uk/permalink/f/n28kah/oxfaleph021270947"><i>A Companion to the Philosophy of Language</i>, 2nd ed.</a> (Blackwell).  
+Tim Williamson (2020) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022124184207026"><i>Suppose and Tell: The Semantics and Heuristics of Conditionals</i></a> (OUP), Ch. 10.
 </p>
-
 </div>
-
-<!--
-David Chalmers and Brian Rabern (2014) '[Two-Dimensional Semantics and the Nesting Problem](https://doi.org/10.1093/analys/anu032)' in *Analysis* 74(2), pp. 210-224.  -->
-
-<div style="page-break-after: always;"></div>
-
-<p><a name="counterfactuals"></a></p>
-
-<h2 id="counterfactuals">5. COUNTERFACTUALS</h2>
-
-<p></p>
-
-<h4 id="task-reading-4">TASK READING</h4>
-
-<div style="padding-left: 1em; text-indent: -1em;">
-
-<p>
-*Kai von Fintel (2012) ‘Subjunctive Conditionals’ in Delia Graff Fara and Gillian Russell, eds. <a href="http://solo.bodleian.ox.ac.uk/permalink/f/n28kah/oxfaleph001086175"><i>The Routledge Companion to Philosophy of Language</i></a> (Routledge).
-</p>
-
-<p class="bibliography" style="margin-bottom:0;">
-David Lewis (1973) <a href="http://solo.bodleian.ox.ac.uk/permalink/f/n28kah/oxfaleph022331797"><i>Counterfactuals</i></a> (Blackwell), §3.4.  
-</p>
-
-<p class="last">
-Robert Stalnaker (1984) <i>Inquiry</i> (Cambridge University Press), Ch. 7.  
-</p>
-
-</div>
-
-<h4 id="further-reading-4">FURTHER READING</h4>
-
-<div style="padding-left: 1em; text-indent: -1em;">
-
-<p></p>
-
-<p class="bibliography" style="margin-bottom:0;">
-Eric Swanson (2012) ‘<a href="https://doi.org/10.1111/j.1933-1592.2011.00507.x">Conditional Excluded Middle without the Limit Assumption</a>’ in <i>Philosophy and Phenomenological Research</i> <b>85</b>(2), pp. 301–21.
-</p>
-
-<p class="last">
-Tim Williamson (2020) <a href="http://solo.bodleian.ox.ac.uk/permalink/f/1lj314/TN_oxford_scholarship10.1093/oso/9780198860662.001.0001"><i>Suppose and Tell: The Semantics and Heuristics of Conditionals</i></a> (OUP), Ch. 10.
-</p>
-
-</div>
-
-    </div>
-    <div id="sidebar">
-		<ul>
-		<li><a href="/index.html">Home</a></li>
-		</ul>
-
-      <h2>Reading Lists</h2>
-      <ul>
-		<li><a href="/syllabuses/101/">Early Modern Philosophy</a></li>
-		<li><a href="/syllabuses/102/">Knowledge and Reality</a></li>
-		<li><a href="/syllabuses/103/">Ethics</a></li>        
- 		<li><a href="/syllabuses/104/">Mind</a></li>
-		<li><a href="/syllabuses/108/">Logic and Language</a></li>
-		<li><a href="/syllabuses/122/">Mathematics</a></li>
-		<li><a href="/syllabuses/125/">Cognitive Science</a></li>
-		<li><a href="/syllabuses/127/">Philosophical Logic</a></li>
-      </ul>
-
-      <h2>Lectures</h2>
-      <ul>
-	  <li><a href="/syllabuses/HT2018_108/">Frege and Tarski</a>, HT 2018</li>
-      <li><a href="/syllabuses/HT2017_108/">Philosophy of Logic</a>, HT 2017</li>	
-      <li><a href="/syllabuses/HT2016_GP/">General Philosophy</a>, HT 2016</li>
-	  </ul>
-<!-- 
-      <h2>General Philosophy, Hilary Term 2016</h2>
-      <ul>
-      <li>1. Scepticism: <a href="/genphil/lecture1.html">html</a> <a href="/genphil/lecture1.pdf">pdf</a></li>
-      <li>2. Knowledge: <a href="/genphil/lecture2.html">html</a> <a href="/genphil/lecture2.pdf">pdf</a></li>
-      <li>3. Induction: <a href="/genphil/lecture3.html">html</a> <a href="/genphil/lecture3.pdf">pdf</a></li>
-      <li>4. Descartes: <a href="/genphil/lecture4.html">html</a> <a href="/genphil/lecture4.pdf">pdf</a></li>
-      <li>5. Mind and Body: <a href="/genphil/lecture5.html">html</a> <a href="/genphil/lecture5.pdf">pdf</a></li>	       
-	  <li>6. Personal Identity: <a href="/genphil/lecture6.html">html</a> <a href="/genphil/lecture6.pdf">pdf</a></li>
-	  <li>7. Free Will: <a href="/genphil/lecture7.html">html</a> <a href="/genphil/lecture7.pdf">pdf</a></li>
-	  <li>8. God and Evil: <a href="/genphil/lecture8.html">html</a> <a href="/genphil/lecture8.pdf">pdf</a></li>
-	  </ul>
--->
-
-    </div>
-  </body>
-</html>
+</details>
+</section>
+<footer>Questions about the list? jonathon [dot] mcintosh [at] philosophy [dot] ox [dot] ac [dot] uk</footer>
+</main></div></div>
+<script>
+document.addEventListener("click", e => { const m = document.querySelector(".menu"); if (m && !m.contains(e.target)) m.open = false; });
+addEventListener("keydown", e => { if (e.key === "Escape") document.querySelector(".menu").open = false; });
+addEventListener("beforeprint", () => document.querySelectorAll("section details").forEach(d => d.open = true));
+</script>
+</body></html>

@@ -1,83 +1,84 @@
-<!DOCTYPE HTML>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <title>Jonny McIntosh - General Philosophy, Hilary Term 2016</title>
-    <link rel="stylesheet" href="/stylesheet.css">
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General Philosophy, Hilary Term 2016 &middot; Jonny McIntosh</title>
+<style>
+:root { --bg:#fbf9f4; --fg:#1d1c1a; --mute:#6d675d; --rule:#ddd6c8; --accent:#7a1f2b; --tint:#f1ece0; }
+@media (prefers-color-scheme: dark) { :root { --bg:#17161a; --fg:#e8e4da; --mute:#9d978b; --rule:#34323a; --accent:#e08a93; --tint:#212026; } }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+body { margin:0; background:var(--bg); color:var(--fg); line-height:1.6; font-size:1.05rem;
+  font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; }
+a { color:var(--accent); text-underline-offset:.15em; text-decoration-thickness:1px; }
+.wrap { max-width:68rem; margin:0 auto; padding:1.5rem 1.25rem 4rem; }
+.top { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.5rem; border-bottom:1px solid var(--rule);
+  padding-bottom:.9rem; font-variant:small-caps; letter-spacing:.06em; color:var(--mute); }
+.top a { color:inherit; text-decoration:none; } .top a:hover { color:var(--accent); }
+.menu { position:relative; margin:0; border:0; } .menu summary { padding:0; color:inherit; list-style:none; letter-spacing:.06em; font-weight:400; }
+.menu summary::-webkit-details-marker { display:none; } .menu summary::after { content:" \25BE"; }
+.menu[open] summary, .menu summary:hover { color:var(--accent); }
+.menu ul { position:absolute; right:0; top:2rem; z-index:5; margin:0; padding:.4rem 0; list-style:none; min-width:17rem;
+  background:var(--bg); border:1px solid var(--rule); box-shadow:0 8px 24px rgba(0,0,0,.14); font-variant:normal; letter-spacing:0; }
+.menu li a { display:block; padding:.4rem 1rem; color:var(--fg); } .menu li a:hover { background:var(--tint); color:var(--accent); }
+.menu li a b { display:inline-block; width:2.4rem; font-weight:400; color:var(--mute); font-variant-numeric:oldstyle-nums; }
+.menu li a[aria-current] { background:var(--tint); }
+.menu .soon { display:block; padding:.4rem 1rem; color:var(--mute); opacity:.65; cursor:default; }
+.menu .soon b { display:inline-block; width:2.4rem; font-weight:400; font-variant-numeric:oldstyle-nums; }
+h1 { font-size:clamp(2rem,5vw,3.2rem); line-height:1.1; margin:2.2rem 0 .3rem; font-weight:600; letter-spacing:-.01em; }
+.sub { color:var(--mute); margin:0 0 2rem; font-style:italic; }
+.grid { display:grid; grid-template-columns:14rem minmax(0,1fr); gap:3rem; }
+nav { position:sticky; top:1.5rem; align-self:start; font-size:.95rem; }
+nav h2 { font-size:.8rem; font-variant:small-caps; letter-spacing:.1em; color:var(--mute); margin:0 0 .5rem; font-weight:400; }
+nav ol { margin:0; padding:0; list-style:none; } nav li { margin:.1rem 0; }
+nav a { display:block; padding:.25rem .6rem; border-left:2px solid var(--rule); text-decoration:none; color:var(--fg); }
+nav a:hover { border-color:var(--accent); color:var(--accent); }
+main { max-width:42rem; }
+.plan { border-bottom:1px solid var(--rule); padding-bottom:1rem; }
+section { margin-top:3rem; }
+.policy { background:var(--tint); padding:1.2rem 1.5rem; margin-top:2rem; font-size:.97rem; }
+.policy h2 { font-size:1.2rem; }
+.key { margin:-.2rem 0 .6rem; font-size:.88rem; color:var(--mute); font-style:italic; }
+h2 { font-size:1.7rem; margin:0 0 .8rem; font-weight:600; display:flex; gap:.8rem; align-items:baseline; }
+h2 span { color:var(--accent); font-variant-numeric:oldstyle-nums; min-width:1.4rem; }
+h3 { font-size:.85rem; font-variant:small-caps; letter-spacing:.1em; color:var(--mute); margin:1.8rem 0 .5rem; font-weight:600; }
+section > ol { background:var(--tint); border-left:3px solid var(--accent); margin:.6rem 0; padding:.8rem 1rem .8rem 2.4rem; }
+section > ol li { margin:.5rem 0; }
+div[style*="text-indent"] { font-size:.97rem; }
+div[style*="text-indent"] p { margin:.5rem 0 !important; }
+details { margin-top:1.8rem; border-top:1px solid var(--rule); }
+summary { cursor:pointer; padding:.7rem 0; font-variant:small-caps; letter-spacing:.1em; font-weight:600; color:var(--mute); }
+summary:hover { color:var(--accent); }
+footer { margin-top:4rem; border-top:1px solid var(--rule); padding-top:1rem; color:var(--mute); font-size:.9rem; }
+@media (max-width:860px) { .grid { grid-template-columns:1fr; gap:1rem; } nav { position:static; }
+  nav ol { columns:2; } }
+@media print { nav, .top { display:none; } .grid { display:block; } body { background:#fff; color:#000; font-size:10.5pt; }
+  section { break-before:page; } a { color:inherit; } }
 
-    <!-- you don't need to keep this, but it's cool for stats! -->
-    <meta name="generator" content="Nanoc 4.11.2">
-  </head>
-  <body>
-    <div id="main">	
-      <p><a name="top"></a></p>
-
-<h1 id="general-philosophy-hilary-term-2016">General Philosophy, Hilary Term 2016</h1>
-
-<p>Below is the schedule for a course of lectures for the <em>General Philosophy</em> component of Oxford’s 1st year course, given in Hilary Term 2016. The lectures provide an introduction to various topics in contemporary epistemology and metaphysics, as well as some themes in Descartes and Hume. Slides are provided for each lecture.</p>
-
-<h3>1. Scepticism</h3>
+.home { max-width:42rem; } .home h2 { font-size:1.25rem; margin:2.4rem 0 .5rem; }
+.lectures h2 { font-size:1.1rem; margin:1.8rem 0 .3rem; } .lectures p { margin:.4rem 0; }
+.home ul { padding-left:1.2rem; } .home li { margin:.3rem 0; } .home li span, .home li.soon { color:var(--mute); }
+</style></head>
+<body><div class="wrap"><header class="top"><a href="/">Jonny McIntosh</a>
+<details class="menu"><summary>Reading lists</summary><ul><li><span class="soon" aria-disabled="true"><b>101</b> Early Modern Philosophy</span></li><li><a href="/syllabuses/102/"><b>102</b> Knowledge &amp; Reality</a></li><li><a href="/syllabuses/103/"><b>103</b> Ethics</a></li><li><a href="/syllabuses/104/"><b>104</b> Philosophy of Mind</a></li><li><a href="/syllabuses/108/"><b>108</b> Philosophy of Logic and Language</a></li><li><span class="soon" aria-disabled="true"><b>122</b> Philosophy of Mathematics</span></li><li><span class="soon" aria-disabled="true"><b>125</b> Philosophy of Cognitive Science</span></li><li><span class="soon" aria-disabled="true"><b>127</b> Philosophical Logic</span></li></ul></details></header>
+<main class="home lectures"><h1>General Philosophy, Hilary Term 2016</h1><p>Below is the schedule for a course of lectures for the <em>General Philosophy</em> component of Oxford’s 1st year course, given in Hilary Term 2016. The lectures provide an introduction to various topics in contemporary epistemology and metaphysics, as well as some themes in Descartes and Hume. Slides are provided for each lecture.</p>
+<h2 id="scepticism">1. Scepticism</h2>
 <p>Slides (<a href="/genphil/lecture1.html">html</a>, <a href="/genphil/lecture1.pdf">pdf</a>)</p>
-
-<h3>2. Knowledge</h3>
+<h2 id="knowledge">2. Knowledge</h2>
 <p>Slides (<a href="/genphil/lecture2.html">html</a>, <a href="/genphil/lecture2.pdf">pdf</a>)</p>
-
-<h3>3. Induction</h3>
+<h2 id="induction">3. Induction</h2>
 <p>Slides (<a href="/genphil/lecture3.html">html</a>, <a href="/genphil/lecture3.pdf">pdf</a>)</p>
-
-<h3>4. Descartes</h3>
+<h2 id="descartes">4. Descartes</h2>
 <p>Slides (<a href="/genphil/lecture4.html">html</a>, <a href="/genphil/lecture4.pdf">pdf</a>)</p>
-
-<h3>5. Mind and Body</h3>
+<h2 id="mind-and-body">5. Mind and Body</h2>
 <p>Slides (<a href="/genphil/lecture5.html">html</a>, <a href="/genphil/lecture5.pdf">pdf</a>)</p>
-
-<h3>6. Personal Identity</h3>
+<h2 id="personal-identity">6. Personal Identity</h2>
 <p>Slides (<a href="/genphil/lecture6.html">html</a>, <a href="/genphil/lecture6.pdf">pdf</a>)</p>
-
-<h3>7. Free Will</h3>
+<h2 id="free-will">7. Free Will</h2>
 <p>Slides (<a href="/genphil/lecture7.html">html</a>, <a href="/genphil/lecture7.pdf">pdf</a>)</p>
-
-<h3>8. God and Evil</h3>
+<h2 id="god-and-evil">8. God and Evil</h2>
 <p>Slides (<a href="/genphil/lecture8.html">html</a>, <a href="/genphil/lecture8.pdf">pdf</a>)</p>
-
-    </div>
-    <div id="sidebar">
-		<ul>
-		<li><a href="/index.html">Home</a></li>
-		</ul>
-
-      <h2>Reading Lists</h2>
-      <ul>
-		<li><a href="/syllabuses/101/">Early Modern Philosophy</a></li>
-		<li><a href="/syllabuses/102/">Knowledge and Reality</a></li>
-		<li><a href="/syllabuses/103/">Ethics</a></li>        
- 		<li><a href="/syllabuses/104/">Mind</a></li>
-		<li><a href="/syllabuses/108/">Logic and Language</a></li>
-		<li><a href="/syllabuses/122/">Mathematics</a></li>
-		<li><a href="/syllabuses/125/">Cognitive Science</a></li>
-		<li><a href="/syllabuses/127/">Philosophical Logic</a></li>
-      </ul>
-
-      <h2>Lectures</h2>
-      <ul>
-	  <li><a href="/syllabuses/HT2018_108/">Frege and Tarski</a>, HT 2018</li>
-      <li><a href="/syllabuses/HT2017_108/">Philosophy of Logic</a>, HT 2017</li>	
-      <li><a href="/syllabuses/HT2016_GP/">General Philosophy</a>, HT 2016</li>
-	  </ul>
-<!-- 
-      <h2>General Philosophy, Hilary Term 2016</h2>
-      <ul>
-      <li>1. Scepticism: <a href="/genphil/lecture1.html">html</a> <a href="/genphil/lecture1.pdf">pdf</a></li>
-      <li>2. Knowledge: <a href="/genphil/lecture2.html">html</a> <a href="/genphil/lecture2.pdf">pdf</a></li>
-      <li>3. Induction: <a href="/genphil/lecture3.html">html</a> <a href="/genphil/lecture3.pdf">pdf</a></li>
-      <li>4. Descartes: <a href="/genphil/lecture4.html">html</a> <a href="/genphil/lecture4.pdf">pdf</a></li>
-      <li>5. Mind and Body: <a href="/genphil/lecture5.html">html</a> <a href="/genphil/lecture5.pdf">pdf</a></li>	       
-	  <li>6. Personal Identity: <a href="/genphil/lecture6.html">html</a> <a href="/genphil/lecture6.pdf">pdf</a></li>
-	  <li>7. Free Will: <a href="/genphil/lecture7.html">html</a> <a href="/genphil/lecture7.pdf">pdf</a></li>
-	  <li>8. God and Evil: <a href="/genphil/lecture8.html">html</a> <a href="/genphil/lecture8.pdf">pdf</a></li>
-	  </ul>
--->
-
-    </div>
-  </body>
-</html>
+</main></div><script>
+document.addEventListener("click", e => { const m = document.querySelector(".menu"); if (m && !m.contains(e.target)) m.open = false; });
+addEventListener("keydown", e => { if (e.key === "Escape") document.querySelector(".menu").open = false; });
+addEventListener("beforeprint", () => document.querySelectorAll("section details").forEach(d => d.open = true));
+</script></body></html>

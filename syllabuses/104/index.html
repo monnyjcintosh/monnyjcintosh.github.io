@@ -48,13 +48,15 @@ div[style*="text-indent"] p { margin:.5rem 0 !important; }
 details { margin-top:1.8rem; border-top:1px solid var(--rule); }
 summary { cursor:pointer; padding:.7rem 0; font-variant:small-caps; letter-spacing:.1em; font-weight:600; color:var(--mute); }
 summary:hover { color:var(--accent); }
+.to-top { text-align:right; margin:1.5rem 0 0; font-size:.85rem; font-variant:small-caps; letter-spacing:.1em; }
+.to-top a { color:var(--mute); text-decoration:none; } .to-top a:hover { color:var(--accent); }
 footer { margin-top:4rem; border-top:1px solid var(--rule); padding-top:1rem; color:var(--mute); font-size:.9rem; }
 @media (max-width:860px) { .grid { grid-template-columns:1fr; gap:1rem; } nav { position:static; }
   nav ol { columns:2; } }
-@media print { nav, .top { display:none; } .grid { display:block; } body { background:#fff; color:#000; font-size:10.5pt; }
+@media print { nav, .top, .to-top { display:none; } .grid { display:block; } body { background:#fff; color:#000; font-size:10.5pt; }
   section { break-before:page; } a { color:inherit; } }
 </style></head>
-<body><div class="wrap">
+<body><div class="wrap" id="top">
 <header class="top"><a href="/">Jonny McIntosh</a>
 <details class="menu"><summary>Reading lists</summary><ul><li><span class="soon" aria-disabled="true"><b>101</b> Early Modern Philosophy</span></li><li><a href="/syllabuses/102/"><b>102</b> Knowledge &amp; Reality</a></li><li><a href="/syllabuses/103/"><b>103</b> Ethics</a></li><li><a href="/syllabuses/104/" aria-current="page"><b>104</b> Philosophy of Mind</a></li><li><a href="/syllabuses/108/"><b>108</b> Philosophy of Logic and Language</a></li><li><span class="soon" aria-disabled="true"><b>122</b> Philosophy of Mathematics</span></li><li><a href="/syllabuses/125/"><b>125</b> Philosophy of Cognitive Science</a></li><li><a href="/syllabuses/127/"><b>127</b> Philosophical Logic</a></li></ul></details></header>
 <h1>Philosophy of Mind</h1>
@@ -96,7 +98,7 @@ Searle, John (1992) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST
 </div>
 <section class="policy"><h2>Policy on AI</h2><p>The situation with AI is evolving very rapidly. I’m interested in the issues it raises, both philosophically and pedagogically. Used appropriately, it can be an incredibly helpful tool. I’m using it increasingly in putting together materials like this reading list. Used <em>in</em>appropriately, to write your essays, say, it may lead to you committing plagiarism, a serious disciplinary matter, and wasting away your time here failing to learn anything. Most students know the difference, and recognise there is no point using AI to take shortcuts when they are going to sit an exam in which they won’t be able to use it anyway. But <u>you</u> may not be sure what’s permissible and what isn’t, never mind what’s helpful and what isn’t. If you use AI in your work, include a short summary of how you use it. We can then talk about it.</p>
 <p>I have used generative AI in producing this and other reading lists as a research, editorial, and general brainstorming tool, both for “grunt work” like HTML coding and copy-editing and more intellectually in helping me hone ideas and sharpen prose. It has vastly improved, but it still makes mistakes, and I often have to reject and correct its outputs. Some of the wording that it generates, e.g. in suggesting reformulations of my prose, inevitably makes it into the final text. I review everything that it produces, however, and make the final decisions about the content that I use. <strong>Responsibility for the final document, including any remaining errors, is mine.</strong></p>
-<p>Generative AI is much better at these tasks than it was, and it is improving all the time. That brings opportunities, but also dangers. AI has been useful to me in writing these reading lists partly because I am a philosopher and know the literature well: I’m therefore able to make informed judgements about when it goes astray and when it doesn’t. If you use it to avoid having to acquire those skills for yourself, e.g. by getting it to write your essays, you will be missing out on precisely the thing you are here for. Relatedly, watch out when using AI to understand difficult texts. The difficulty of a text is sometimes part of the point of reading it. Reading instead an imperfect and possibly mistaken AI summary of that text defeats that purpose, and deprives you of an opportunity to pick up another of those skills that you are here to acquire. <strong>If you are worried about this, or want to find out more, please do not hesitate to ask me.</strong></p>
+<p>Generative AI is much better at these tasks than it was, and it is improving all the time. That brings opportunities, but also dangers. AI has been useful to me in writing these reading lists partly because I am a professional philosopher and know the literature: I’m therefore able to make informed judgements about when it goes astray and when it doesn’t. If you use it to avoid having to acquire those skills for yourself, e.g. by getting it to write your essays, you will be missing out on precisely the thing you are here for. Relatedly, watch out when using AI to understand difficult texts. The difficulty of a text is sometimes part of the point of reading it. Reading instead an imperfect and possibly mistaken AI summary of that text defeats that purpose, and deprives you of an opportunity to pick up another of those skills that you are here to acquire. <strong>If you are worried about this, or want to find out more, please do not hesitate to ask me.</strong></p>
 </section>
 <section id="topic-1"><h2><span>1</span>Other Minds</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following essay questions:</p>
@@ -194,7 +196,7 @@ Sober, Elliott (2000) ‘<a href="http://www.jstor.org/stable/2678410">Evolution
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-2"><h2><span>2</span>Pain and Bodily Sensation</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following questions:</p>
 <ol type="1">
@@ -310,7 +312,7 @@ Tye, Michael (1984) ‘<a href="https://www.jstor.org/stable/20014062">Pain and 
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-3"><h2><span>3</span>Functionalism</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following questions:</p>
 <ol type="1">
@@ -403,7 +405,7 @@ Shoemaker, Sydney (1981a) ‘<a href="https://www.jstor.org/stable/43153847">Som
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-4"><h2><span>4</span>Consciousness</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following questions:</p>
 <ol type="1">
@@ -500,7 +502,7 @@ Nida-Rümelin, Martine (1998) ‘<a href="https://doi.org/10.2307/2653630">On Be
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-5"><h2><span>5</span>Intentionality</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following questions:</p>
 <ol type="1">
@@ -633,7 +635,7 @@ Tye, Michael (1995) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-6"><h2><span>6</span>Emotion</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following questions:</p>
 <ol type="1">
@@ -739,7 +741,7 @@ Wollheim, Richard (1999) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-7"><h2><span>7</span>Imagination</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following questions:</p>
 <ol type="1">
@@ -836,7 +838,7 @@ Wollheim, Richard (1973) ‘Imagination and Identification’ in his <i>On Art a
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-8"><h2><span>8</span>Memory</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following questions:</p>
 <ol type="1">
@@ -942,7 +944,7 @@ Russell, Bertrand (1921) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <footer>Questions about the list? jonathon [dot] mcintosh [at] philosophy [dot] ox [dot] ac [dot] uk</footer>
 </main></div></div>
 <script>

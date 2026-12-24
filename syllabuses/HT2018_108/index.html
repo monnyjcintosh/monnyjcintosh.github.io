@@ -48,10 +48,12 @@ div[style*="text-indent"] p { margin:.5rem 0 !important; }
 details { margin-top:1.8rem; border-top:1px solid var(--rule); }
 summary { cursor:pointer; padding:.7rem 0; font-variant:small-caps; letter-spacing:.1em; font-weight:600; color:var(--mute); }
 summary:hover { color:var(--accent); }
+.to-top { text-align:right; margin:1.5rem 0 0; font-size:.85rem; font-variant:small-caps; letter-spacing:.1em; }
+.to-top a { color:var(--mute); text-decoration:none; } .to-top a:hover { color:var(--accent); }
 footer { margin-top:4rem; border-top:1px solid var(--rule); padding-top:1rem; color:var(--mute); font-size:.9rem; }
 @media (max-width:860px) { .grid { grid-template-columns:1fr; gap:1rem; } nav { position:static; }
   nav ol { columns:2; } }
-@media print { nav, .top { display:none; } .grid { display:block; } body { background:#fff; color:#000; font-size:10.5pt; }
+@media print { nav, .top, .to-top { display:none; } .grid { display:block; } body { background:#fff; color:#000; font-size:10.5pt; }
   section { break-before:page; } a { color:inherit; } }
 
 .home { max-width:42rem; } .home h2 { font-size:1.25rem; margin:2.4rem 0 .5rem; }

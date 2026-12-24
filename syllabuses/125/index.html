@@ -48,13 +48,15 @@ div[style*="text-indent"] p { margin:.5rem 0 !important; }
 details { margin-top:1.8rem; border-top:1px solid var(--rule); }
 summary { cursor:pointer; padding:.7rem 0; font-variant:small-caps; letter-spacing:.1em; font-weight:600; color:var(--mute); }
 summary:hover { color:var(--accent); }
+.to-top { text-align:right; margin:1.5rem 0 0; font-size:.85rem; font-variant:small-caps; letter-spacing:.1em; }
+.to-top a { color:var(--mute); text-decoration:none; } .to-top a:hover { color:var(--accent); }
 footer { margin-top:4rem; border-top:1px solid var(--rule); padding-top:1rem; color:var(--mute); font-size:.9rem; }
 @media (max-width:860px) { .grid { grid-template-columns:1fr; gap:1rem; } nav { position:static; }
   nav ol { columns:2; } }
-@media print { nav, .top { display:none; } .grid { display:block; } body { background:#fff; color:#000; font-size:10.5pt; }
+@media print { nav, .top, .to-top { display:none; } .grid { display:block; } body { background:#fff; color:#000; font-size:10.5pt; }
   section { break-before:page; } a { color:inherit; } }
 </style></head>
-<body><div class="wrap">
+<body><div class="wrap" id="top">
 <header class="top"><a href="/">Jonny McIntosh</a>
 <details class="menu"><summary>Reading lists</summary><ul><li><span class="soon" aria-disabled="true"><b>101</b> Early Modern Philosophy</span></li><li><a href="/syllabuses/102/"><b>102</b> Knowledge &amp; Reality</a></li><li><a href="/syllabuses/103/"><b>103</b> Ethics</a></li><li><a href="/syllabuses/104/"><b>104</b> Philosophy of Mind</a></li><li><a href="/syllabuses/108/"><b>108</b> Philosophy of Logic and Language</a></li><li><span class="soon" aria-disabled="true"><b>122</b> Philosophy of Mathematics</span></li><li><a href="/syllabuses/125/" aria-current="page"><b>125</b> Philosophy of Cognitive Science</a></li><li><a href="/syllabuses/127/"><b>127</b> Philosophical Logic</a></li></ul></details></header>
 <h1>Philosophy of Cognitive Science</h1>
@@ -95,7 +97,7 @@ footer { margin-top:4rem; border-top:1px solid var(--rule); padding-top:1rem; co
 </div>
 <section class="policy"><h2>Policy on AI</h2><p>The situation with AI is evolving very rapidly. I’m interested in the issues it raises, both philosophically and pedagogically. Used appropriately, it can be an incredibly helpful tool. I’m using it increasingly in putting together materials like this reading list. Used <em>in</em>appropriately, to write your essays, say, it may lead to you committing plagiarism, a serious disciplinary matter, and wasting away your time here failing to learn anything. Most students know the difference, and recognise there is no point using AI to take shortcuts when they are going to sit an exam in which they won’t be able to use it anyway. But <u>you</u> may not be sure what’s permissible and what isn’t, never mind what’s helpful and what isn’t. If you use AI in your work, include a short summary of how you use it. We can then talk about it.</p>
 <p>I have used generative AI in producing this and other reading lists as a research, editorial, and general brainstorming tool, both for “grunt work” like HTML coding and copy-editing and more intellectually in helping me hone ideas and sharpen prose. It has vastly improved, but it still makes mistakes, and I often have to reject and correct its outputs. Some of the wording that it generates, e.g. in suggesting reformulations of my prose, inevitably makes it into the final text. I review everything that it produces, however, and make the final decisions about the content that I use. <strong>Responsibility for the final document, including any remaining errors, is mine.</strong></p>
-<p>Generative AI is much better at these tasks than it was, and it is improving all the time. That brings opportunities, but also dangers. AI has been useful to me in writing these reading lists partly because I am a philosopher and know the literature well: I’m therefore able to make informed judgements about when it goes astray and when it doesn’t. If you use it to avoid having to acquire those skills for yourself, e.g. by getting it to write your essays, you will be missing out on precisely the thing you are here for. Relatedly, watch out when using AI to understand difficult texts. The difficulty of a text is sometimes part of the point of reading it. Reading instead an imperfect and possibly mistaken AI summary of that text defeats that purpose, and deprives you of an opportunity to pick up another of those skills that you are here to acquire. <strong>If you are worried about this, or want to find out more, please do not hesitate to ask me.</strong></p>
+<p>Generative AI is much better at these tasks than it was, and it is improving all the time. That brings opportunities, but also dangers. AI has been useful to me in writing these reading lists partly because I am a professional philosopher and know the literature: I’m therefore able to make informed judgements about when it goes astray and when it doesn’t. If you use it to avoid having to acquire those skills for yourself, e.g. by getting it to write your essays, you will be missing out on precisely the thing you are here for. Relatedly, watch out when using AI to understand difficult texts. The difficulty of a text is sometimes part of the point of reading it. Reading instead an imperfect and possibly mistaken AI summary of that text defeats that purpose, and deprives you of an opportunity to pick up another of those skills that you are here to acquire. <strong>If you are worried about this, or want to find out more, please do not hesitate to ask me.</strong></p>
 </section>
 <section id="topic-1"><h2><span>1</span>Computationalism and the LOTH</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following essay questions:</p>
@@ -234,7 +236,7 @@ Turing, Alan M. (1950) ‘<a href="https://doi.org/10.1093/mind/LIX.236.433">Com
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-2"><h2><span>2</span>Knowledge of Language</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following essay questions:</p>
 <ol type="1">
@@ -364,7 +366,7 @@ Wright, Crispin (1986) ‘Theories of Meaning and Speakers’ Knowledge’ in hi
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-3"><h2><span>3</span>Marr&#x27;s Levels</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following essay questions:</p>
 <ol type="1">
@@ -484,7 +486,7 @@ Shapiro, Lawrence A. (1997) ‘<a href="https://www.jstor.org/stable/188373">A C
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-4"><h2><span>4</span>Psychological Theorising</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following questions:</p>
 <ol type="1">
@@ -607,7 +609,7 @@ Weiskopf, Daniel (2017) ‘The Explanatory Autonomy of Cognitive Models’ in Da
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-5"><h2><span>5</span>Modularity</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following essay questions:</p>
 <ol type="1">
@@ -734,7 +736,7 @@ Van Rooij, Iris (2008) ‘<a href="https://doi.org/10.1080/03640210801897856">Th
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-6"><h2><span>6</span>Connectionism</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following essay questions:</p>
 <ol type="1">
@@ -771,13 +773,13 @@ Smolensky, Paul (1991) ‘Connectionism, Constituency and the Language of Though
 <h3>Introductory Reading</h3><p>By way of an introduction to this week’s topic, try any of the following. Churchland (1990) provides an accessible, non-technical introduction to connectionist networks, explaining their architecture and operation, how they learn, and how they can be used to model cognitive capacities, and is a good starting point for understanding the original connectionist approach. McLaughlin (2004) offers a philosophical introduction to computationalism and connectionism, explaining the differences between classical and connectionist approaches to cognitive architecture and their respective implications for the philosophy of mind. Buckner and Garson (1997/2019) is a useful overview of connectionism and the philosophical debates around it, including its relationship to classical computationalism and the systematicity challenge. This is a good general orientation, particularly if you want a broader introduction to the issues.</p>
 <div style="padding-left: 1em; text-indent: -1em;">
 <p class="bibliography" style="margin-bottom:0;">
-Churchland, Paul (1990) ‘<a href="https://www.dropbox.com/scl/fi/oe7ibkv8xdxj3v90abl0x/Churchland_1990_Cognitive-Activity-in-Artificial-Neural-Networks.pdf?rlkey=6gfnejlbyhinh8l0hrsmgenbu&dl=0">Cognitive Activity in Artificial Neural Networks</a>’ in Edward E. Smith and Daniel N. Osherson, eds. <i>An Invitation to Cognitive Science, Volume 3: Thinking</i> (MIT Press). Reprinted in Robert Cummins and Denise Dellarosa Cummins, eds. (2000) <i>Minds, Brains, and Computers</i> (Blackwell).
+*Churchland, Paul (1990) ‘<a href="https://www.dropbox.com/scl/fi/oe7ibkv8xdxj3v90abl0x/Churchland_1990_Cognitive-Activity-in-Artificial-Neural-Networks.pdf?rlkey=6gfnejlbyhinh8l0hrsmgenbu&dl=0">Cognitive Activity in Artificial Neural Networks</a>’ in Edward E. Smith and Daniel N. Osherson, eds. <i>An Invitation to Cognitive Science, Volume 3: Thinking</i> (MIT Press). Reprinted in Robert Cummins and Denise Dellarosa Cummins, eds. (2000) <i>Minds, Brains, and Computers</i> (Blackwell).
 </p>
 <p class="bibliography" style="margin-bottom:0;">
-McLaughlin, Brian P. (2004) ‘<a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022195553307026">Computationalism, Connectionism, and the Philosophy of Mind</a>’ in Luciano Floridi, ed. <i>The Blackwell Guide to the Philosophy of Computing and Information</i> (Blackwell).
+*McLaughlin, Brian P. (2004) ‘<a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022195553307026">Computationalism, Connectionism, and the Philosophy of Mind</a>’ in Luciano Floridi, ed. <i>The Blackwell Guide to the Philosophy of Computing and Information</i> (Blackwell).
 </p>
 <p class="bibliography" style="margin-bottom:0;">
-Buckner, Cameron, and James Garson (1997/2019) ‘<a href="https://plato.stanford.edu/archives/spr2025/entries/connectionism/">Connectionism</a>’ in Edward N. Zalta and Uri Nodelman, eds. <i>Stanford Encyclopedia of Philosophy</i> (Spring 2025 edition).
+*Buckner, Cameron, and James Garson (1997/2019) ‘<a href="https://plato.stanford.edu/archives/spr2025/entries/connectionism/">Connectionism</a>’ in Edward N. Zalta and Uri Nodelman, eds. <i>Stanford Encyclopedia of Philosophy</i> (Spring 2025 edition).
 </p>
 </div>
 
@@ -839,7 +841,7 @@ Shea, Nicholas (2007) ‘<a href="https://doi.org/10.1111/j.1468-0017.2007.00308
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-7"><h2><span>7</span>Neuropsychology and Neuroimaging</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following questions:</p>
 <ol type="1">
@@ -949,7 +951,7 @@ Van Orden, Guy C., Bruce F. Pennington, and Gregory O. Stone (2001) ‘<a href="
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <section id="topic-8"><h2><span>8</span>Consciousness</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following questions:</p>
 <ol type="1">
@@ -959,7 +961,7 @@ Van Orden, Guy C., Bruce F. Pennington, and Gregory O. Stone (2001) ‘<a href="
 </ol>
 
 <h3>Core Reading</h3><p>Consciousness is our final topic, and in some respects it brings together a number of questions that have run through the course. In previous weeks, we have considered how the mind might be understood as a computational system, how cognitive processes and structures might be represented and explained, and what makes psychological inquiry scientific. Here we confront a particularly challenging question about the scope of such inquiry: can consciousness, and especially the subjective character of conscious experience, be adequately investigated and explained by cognitive science? This raises questions not only about the nature of consciousness itself, but also about the kinds of evidence available to scientists studying it, the role of first-person reports, and what would count as a satisfactory scientific account.</p>
-<p>The six Core Readings approach these questions from different directions. I suggest starting with the two most foundational readings, Block (1995) and Chalmers (1995), which will give you a better sense of the central philosophical issues and the background to the different essay questions. Block (1995) distinguishes between access and phenomenal consciousness, arguing that conflating the two has distorted philosophical and scientific work on consciousness. Chalmers (1995) influentially articulates what he calls the ‘hard problem’ of consciousness, distinguishing it from various ‘easy’ problems. You can then focus on the remaining readings according to the questions that interest you most. Goldman (2000) considers how the contemporary cognitive scientific practice of relying on first-person reports can be rationalised, arguing (a) that scientists’ reliance on their subjects’ reports tacitly appeals to their own introspective reliability but (b) that this does not render their conclusions about conscious states unjustified. Chalmers (2004) considers how, in light of the hard problem, a science of consciousness is possible, addressing, among other things, arguments of those, such as Daniel Dennett, who argue that it is not essentially dependent on first-person reports. Block (2007) presents empirical data, including the results of the Sperling experiment, that he takes to demonstrate that phenomenal consciousness ‘overflows’, and can be dissociated from, access consciousness. Cohen and Dennett (2011), among other things, respond to Block, offering a reinterpretation of Sperling’s results on which there is no ‘overflow’.</p>
+<p>The six Core Readings approach these questions from different directions. I suggest starting with the two most foundational readings, Block (1995) and Chalmers (1995), which will give you a better sense of the central philosophical issues and the background to the different essay questions. Block (1995) distinguishes between access and phenomenal consciousness, arguing that conflating the two has distorted philosophical and scientific work on consciousness. Chalmers (1995) influentially articulates what he calls the ‘hard problem’ of consciousness, distinguishing it from various ‘easy’ problems. You can then focus on the remaining readings according to the questions that interest you most. Goldman (2000) considers how the contemporary cognitive scientific practice of relying on first-person reports can be rationalised, arguing (a) that scientists’ reliance on their subjects’ reports tacitly appeals to their own introspective reliability but (b) that this does not render their conclusions about conscious states unjustified. Chalmers (2004) considers how, in light of the hard problem, a science of consciousness is possible, addressing, among other things, arguments of those, such as Daniel Dennett, who argue that it is not essentially dependent on first-person reports. Block (2007) presents empirical data, including the results of the Sperling experiment, that he takes to demonstrate that phenomenal consciousness ‘overflows’, and can be dissociated from, access consciousness. Phillips (2011) critically examines the appeal of Sperling’s experiments to support the overflow thesis. Drawing on evidence for postdictive perception, he challenges the assumption that subjects’ experience of the initial display is independent of which row is subsequently cued, and develops an alternative interpretation of the experimental results on which they do not establish phenomenal overflow. He also considers whether other experimental findings appealed to in support of overflow escape his objections.</p>
 <div style="padding-left: 1em; text-indent: -1em;">
 <p class="bibliography" style="margin-bottom:0;">
 Block, Ned J. (1995) ‘<a href="https://doi.org/10.1037/h0022263">On a Confusion About a Function of Consciousness</a>’ in <i>Behavioral and Brain Sciences</i> <b>18</b>(2), pp. 227-47. See also the Open Peer Commentary following the article. Reprinted in his (2007) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022148407407026"><i>Consciousness, Function, and Representation: Collected Papers, Volume 1</i></a> (MIT Press).
@@ -974,10 +976,10 @@ Chalmers, David J. (1995) ‘<a href="https://www.ingentaconnect.com/content/imp
 — (2004) ‘How Can We Construct a Science of Consciousness?’ in Michael S. Gazzaniga, ed. <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022191297907026"><i>The Cognitive Neurosciences III</i></a> (MIT Press). Reprinted with an Afterword in his (2010) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022122562107026"><i>The Character of Consciousness</i></a> (OUP).
 </p>
 <p class="bibliography" style="margin-bottom:0;">
-Cohen, Michael and Daniel C. Dennett (2011) ‘<a href="http://doi.org/10.1016/j.tics.2011.06.008">Consciousness Cannot Be Separated From Function</a>’ in <i>Trends in Cognitive Sciences</i> <b>15</b>(8), pp. 358–64.
+Goldman, Alvin I. (2000) ‘<a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/1h8il1q/cdi_ingenta_journals_imp_jcs_2000_00000007_00000005_1017">Can Science Know When You’re Conscious? Epistemological Foundations of Consciousness Research</a>’ in <i>Journal of Consciousness Studies</i> <b>7</b>(5), pp. 3-22. Reprinted in his (2002) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022088818007026"><i>Pathways to Knowledge: Private and Public</i></a> (OUP).
 </p>
 <p class="last">
-Goldman, Alvin I. (2000) ‘<a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/1h8il1q/cdi_ingenta_journals_imp_jcs_2000_00000007_00000005_1017">Can Science Know When You’re Conscious? Epistemological Foundations of Consciousness Research</a>’ in <i>Journal of Consciousness Studies</i> <b>7</b>(5), pp. 3-22. Reprinted in his (2002) <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991022088818007026"><i>Pathways to Knowledge: Private and Public</i></a> (OUP).
+Phillips, Ian (2011) ‘<a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-0017.2011.01422.x">Perception and Iconic Memory: What Sperling Doesn’t Show</a>’ in <i>Mind and Language</i> <b>26</b>(4), pp. 381-411.
 </p>
 </div>
 
@@ -994,7 +996,7 @@ Goldman, Alvin I. (2000) ‘<a href="https://solo.bodleian.ox.ac.uk/permalink/44
 </p>
 </div>
 
-<details><summary>Further Reading</summary><p>Block (1995), in the Core Reading, draws his influential distinction between phenomenal and access consciousness, and argues that Sperling’s experiments—in which subjects are briefly shown an array of letters and, immediately afterwards, given a cue indicating which row to report—show that phenomenal-consciousness can ‘overflow’ access-consciousness, i.e. that we can be phenomenally-conscious of more than we are access-conscious of. Cohen and Dennett (2011) in the Core Reading challenge this interpretation, arguing that the results can be explained without supposing that we are phenomenally conscious of the identities of all the letters before the cue is presented. Phillips (2011) offers a response to Block, drawing on evidence for <em>postdictive perception</em> to question whether the experience of the initial display is independent of which row is subsequently cued. If the cue can influence how the earlier display is experienced, we cannot simply combine the results from trials with different cues to establish that all the letters were phenomenally represented in any one experience. In his (2011) paper, Block responds to these and other criticisms, defending the overflow argument against empirical and conceptual objections, while in his (2014) paper he develops the case further by considering experimental evidence that we consciously perceive properties of objects outside the focus of attention. For recent discussions of these questions, see the contributions to Fazekas and Overgaard, eds. (2018), a themed issue on the topic.</p>
+<details><summary>Further Reading</summary><p>Block (1995), in the Core Reading, draws his influential distinction between phenomenal and access consciousness, and argues that Sperling’s experiments—in which subjects are briefly shown an array of letters and, immediately afterwards, given a cue indicating which row to report—show that phenomenal-consciousness can ‘overflow’ access-consciousness, i.e. that we can be phenomenally-conscious of more than we are access-conscious of. Cohen and Dennett (2011) in the Core Reading challenge this interpretation, arguing that the results can be explained without supposing that we are phenomenally conscious of the identities of all the letters before the cue is presented. Phillips (2011), in the Core Reading, offers a response to Block, drawing on evidence for <em>postdictive perception</em> to question whether the experience of the initial display is independent of which row is subsequently cued. Cohen and Dennett (2011) offer a broader challenge to theories that distinguish phenomenal consciousness from cognitive function. Their ‘perfect experiment’ is designed to show that the postulation of conscious experiences wholly independent of cognitive access makes such theories empirically unfalsifiable: if a subject has no functional access to an experience, there is no way to establish that it occurs. They defend a more inclusive conception of cognitive access, arguing that conscious experience should be understood in terms of the cognitive functions that make it available to the subject. In his (2011) paper, Block responds to these and other criticisms, defending the overflow argument against empirical and conceptual objections, while in his (2014) paper he develops the case further by considering experimental evidence that we consciously perceive properties of objects outside the focus of attention. For recent discussions of these questions, see the contributions to Fazekas and Overgaard, eds. (2018), a themed issue on the topic.</p>
 <p>Think also about the converse claim, that there can be access consciousness without phenomenal consciousness. One of the main sources of evidence appealed to in support of this possibility is <em>blindsight</em>, in which patients with damage to parts of the visual cortex can discriminate visual stimuli in areas of their visual field in which they report being blind. Dretske (2006) discusses the possibility of perception without awareness, while Overgaard (2011) reviews the evidence concerning blindsight, arguing that it fails to establish the thesis. Phillips (2021) argues that blindsight is better understood, not as access consciousness without phenomenal consciousness, but as involving qualitatively degraded conscious vision. Take a look also at De Gelder et al. (2008), presenting an empirical case (patient TN) often cited as a real-world approximation of <em>super</em>blindsight, the ability to use visual information to guide complex behaviour, such as navigating around obstacles, despite an apparent absence of conscious vision. Zeman et al. (2015) introduce the phenomenon (and coin the term) <em>aphantasia</em>, the reported absence of voluntary mental imagery, which has also been invoked in connection with the possibility of access consciousness without phenomenal consciousness. See especially in this connection Nanay (2021).</p>
 <p>These debates raise an important methodological question: how can we establish what subjects consciously experience, and what role should we give to their own reports? For discussion, see Schwitzgebel (2008), arguing that introspective reports can be unreliable guides to even very basic features of current conscious experience, Dennett (2018), articulating and defending his heterophenomenological position, on which first-person reports are to be treated as third-person data about what a subject sincerely asserts, and Tsuchiya et al. (2015), a review of experimental methods for investigating consciousness without requiring subjects to report their experiences, discussing the advantages and limitations of so-called ‘no-report paradigms’. In connection with this last paper (and Goldman’s worries about whether such evidence is really as report-free as it appears) have a think about Owen et al. (2006), a classic real-world case of consciousness apparently detected without a verbal report.</p>
 <p>There is a more fundamental question looming over these methodological questions: even if we can establish what subjects experience, can phenomenal consciousness itself be scientifically explained?Chalmers (1995), in the Core Reading, argues that explaining the cognitive functions associated with consciousness does not suffice to explain phenomenal experience, introducing the distinction between the ‘easy’ problems and the ‘hard’ problem of consciousness. In his (2004) paper, he considers how we might nevertheless construct a science of consciousness, discussing the relationship between first-person and third-person data and the prospects for a systematic theory of experience. Dennett (2018) challenges the assumption that there is anything to explain beyond what can be characterised in functional terms, arguing that the supposed distinction between explaining access consciousness and explaining phenomenal consciousness rests on a confusion. Block (2005) argues, unsurprisingly, for the view that phenomenal consciousness is a genuine phenomenon for cognitive neuroscience to explain, but also for the optimistic view that it can be captured, having different neural correlates to access consciousness.</p>
@@ -1009,7 +1011,7 @@ Block, Ned J. (2005) ‘<a href="https://doi.org/10.1016/j.tics.2004.12.006">Two
 — (2014) ‘<a href="http://linkinghub.elsevier.com/retrieve/pii/S1364661314001272">Rich Conscious Perception Outside Focal Attention</a>’ in <i>Trends in Cognitive Sciences</i> <b>18</b>(9), pp. 445–7.
 </p>
 <p class="bibliography" style="margin-bottom:0;">
-De Gelder, Beatrice, Marco Tamietto, Geert Van Boxtel, Rainer Goebel, Arash Sahraie, Jan Van Den Stock, Bernard M. C. Stienen, Lawrence Weiskrantz, and Alan Pegna (2008) ‘<a href="https://doi.org/10.1016/j.cub.2008.11.002">Intact Navigation Skills After Bilateral Loss of Striate Cortex</a>’ in <i>Current Biology</i> <b>18</b>(24), pp. R1128–9.
+Cohen, Michael and Daniel C. Dennett (2011) ‘<a href="http://doi.org/10.1016/j.tics.2011.06.008">Consciousness Cannot Be Separated From Function</a>’ in <i>Trends in Cognitive Sciences</i> <b>15</b>(8), pp. 358–64.
 </p>
 <p class="bibliography" style="margin-bottom:0;">
 Dennett, Daniel C. (2018) ‘The Fantasy of First-Person Science’ in Shyam Wuppuluri and Francisco Antonio Doria, eds. <a href="https://solo.bodleian.ox.ac.uk/permalink/44OXF_INST/rl48sd/alma991025312160907026"><i>The Map and the Territory: Exploring the Foundations of Science, Thought and Reality</i></a> (Springer).
@@ -1021,6 +1023,9 @@ Dretske, Fred (2006) ‘Perception without Awareness’ in Tamar Szabo Gendler a
 Fazekas, Peter, and Morten Overgaard, eds. (2018) <i>Philosophical Transactions of the Royal Society B: Biological Sciences</i> <b>373</b>(1755), <a href="https://royalsocietypublishing.org/rstb/issue/373/1755">Theme Issue: Perceptual Consciousness and Cognitive Access</a>.
 </p>
 <p class="bibliography" style="margin-bottom:0;">
+De Gelder, Beatrice, Marco Tamietto, Geert Van Boxtel, Rainer Goebel, Arash Sahraie, Jan Van Den Stock, Bernard M. C. Stienen, Lawrence Weiskrantz, and Alan Pegna (2008) ‘<a href="https://doi.org/10.1016/j.cub.2008.11.002">Intact Navigation Skills After Bilateral Loss of Striate Cortex</a>’ in <i>Current Biology</i> <b>18</b>(24), pp. R1128–9.
+</p>
+<p class="bibliography" style="margin-bottom:0;">
 Nanay, Bence (2021) ‘<a href="https://doi.org/10.1098/rstb.2019.0689">Unconscious Mental Imagery</a>’ in <i>Philosophical Transactions of the Royal Society B: Biological Sciences</i> <b>376</b>(1817), pp. 1–9.
 </p>
 <p class="bibliography" style="margin-bottom:0;">
@@ -1030,10 +1035,7 @@ Overgaard, Morten (2011) ‘<a href="https://doi.org/10.1007/s00221-011-2578-2">
 Owen, Adrian M., Martin R. Coleman, Melanie Boly, Matthew H. Davis, Steven Laureys, and John D. Pickard (2006) ‘<a href="https://doi.org/10.1126/science.1130197">Detecting Awareness in the Vegetative State</a>’ in <i>Science</i> <b>313</b>(5792), p. 1402.
 </p>
 <p class="bibliography" style="margin-bottom:0;">
-Phillips, Ian (2011) ‘<a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-0017.2011.01422.x">Perception and Iconic Memory: What Sperling Doesn’t Show</a>’ in <i>Mind and Language</i> <b>26</b>(4), pp. 381-411.
-</p>
-<p class="bibliography" style="margin-bottom:0;">
-— (2021) ‘<a href="https://doi.org/10.1037/rev0000254">Blindsight is Qualitatively Degraded Conscious Vision</a>’ in <i>Psychological Review</i> <b>128</b>(3), pp. 558–84.
+Phillips, Ian (2021) ‘<a href="https://doi.org/10.1037/rev0000254">Blindsight is Qualitatively Degraded Conscious Vision</a>’ in <i>Psychological Review</i> <b>128</b>(3), pp. 558–84.
 </p>
 <p class="bibliography" style="margin-bottom:0;">
 Schwitzgebel, Eric (2008) ‘<a href="https://doi.org/10.1215/00318108-2007-037">The Unreliability of Naive Introspection</a>’ in <i>The Philosophical Review</i> <b>117</b>(2), pp. 245–73.
@@ -1046,7 +1048,7 @@ Zeman, Adam, Michaela Dewar, and Sergio Della Sala (2015) ‘<a href="https://do
 </p>
 </div>
 </details>
-</section>
+<p class="to-top"><a href="#top">(TOP)</a></p></section>
 <footer>Questions about the list? jonathon [dot] mcintosh [at] philosophy [dot] ox [dot] ac [dot] uk</footer>
 </main></div></div>
 <script>

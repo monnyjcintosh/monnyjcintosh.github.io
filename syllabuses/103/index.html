@@ -22,6 +22,8 @@ a { color:var(--accent); text-underline-offset:.15em; text-decoration-thickness:
 .menu li a { display:block; padding:.4rem 1rem; color:var(--fg); } .menu li a:hover { background:var(--tint); color:var(--accent); }
 .menu li a b { display:inline-block; width:2.4rem; font-weight:400; color:var(--mute); font-variant-numeric:oldstyle-nums; }
 .menu li a[aria-current] { background:var(--tint); }
+.menu .menu-sep { border-top:1px solid var(--rule); margin-top:.3rem; padding-top:.3rem; }
+.menu .menu-sep a { padding-left:3.4rem; }
 .menu .soon { display:block; padding:.4rem 1rem; color:var(--mute); opacity:.65; cursor:default; }
 .menu .soon b { display:inline-block; width:2.4rem; font-weight:400; font-variant-numeric:oldstyle-nums; }
 h1 { font-size:clamp(2rem,5vw,3.2rem); line-height:1.1; margin:2.2rem 0 .3rem; font-weight:600; letter-spacing:-.01em; }
@@ -35,8 +37,6 @@ nav a:hover { border-color:var(--accent); color:var(--accent); }
 main { max-width:42rem; }
 .plan { border-bottom:1px solid var(--rule); padding-bottom:1rem; }
 section { margin-top:3rem; }
-.policy { background:var(--tint); padding:1.2rem 1.5rem; margin-top:2rem; font-size:.97rem; }
-.policy h2 { font-size:1.2rem; }
 .key { margin:-.2rem 0 .6rem; font-size:.88rem; color:var(--mute); font-style:italic; }
 h2 { font-size:1.7rem; margin:0 0 .8rem; font-weight:600; display:flex; gap:.8rem; align-items:baseline; }
 h2 span { color:var(--accent); font-variant-numeric:oldstyle-nums; min-width:1.4rem; }
@@ -58,7 +58,7 @@ footer { margin-top:4rem; border-top:1px solid var(--rule); padding-top:1rem; co
 </style></head>
 <body><div class="wrap" id="top">
 <header class="top"><a href="/">Jonny McIntosh</a>
-<details class="menu"><summary>Reading lists</summary><ul><li><span class="soon" aria-disabled="true"><b>101</b> Early Modern Philosophy</span></li><li><a href="/syllabuses/102/"><b>102</b> Knowledge &amp; Reality</a></li><li><a href="/syllabuses/103/" aria-current="page"><b>103</b> Ethics</a></li><li><a href="/syllabuses/104/"><b>104</b> Philosophy of Mind</a></li><li><a href="/syllabuses/108/"><b>108</b> Philosophy of Logic and Language</a></li><li><span class="soon" aria-disabled="true"><b>122</b> Philosophy of Mathematics</span></li><li><a href="/syllabuses/125/"><b>125</b> Philosophy of Cognitive Science</a></li><li><a href="/syllabuses/127/"><b>127</b> Philosophical Logic</a></li></ul></details></header>
+<details class="menu"><summary>Reading lists</summary><ul><li><span class="soon" aria-disabled="true"><b>101</b> Early Modern Philosophy</span></li><li><a href="/syllabuses/102/"><b>102</b> Knowledge &amp; Reality</a></li><li><a href="/syllabuses/103/" aria-current="page"><b>103</b> Ethics</a></li><li><a href="/syllabuses/104/"><b>104</b> Philosophy of Mind</a></li><li><a href="/syllabuses/108/"><b>108</b> Philosophy of Logic and Language</a></li><li><span class="soon" aria-disabled="true"><b>122</b> Philosophy of Mathematics</span></li><li><a href="/syllabuses/125/"><b>125</b> Philosophy of Cognitive Science</a></li><li><a href="/syllabuses/127/"><b>127</b> Philosophical Logic</a></li><li class="menu-sep"><a href="/ai-policy/">Policy on AI</a></li></ul></details></header>
 <h1>Ethics</h1>
 <p class="sub">Essay questions and reading lists &middot; Hilary Term 2027 &middot; last updated 17 December 2026</p>
 <div class="grid">
@@ -81,10 +81,6 @@ footer { margin-top:4rem; border-top:1px solid var(--rule); padding-top:1rem; co
 <h4 id="acknowledgements">Acknowledgements</h4>
 <p>The current version of this reading list was put together in light of using previous incarnations in teaching Ethics to undergraduates in Oxford over the years. I’m grateful to various friends and colleagues for advice and discussion, especially Alex Bown, Nadine Elzein, Edward Harcourt, Ulrike Heuer, Chris Jay, Ed Lamb, Mike Martin, Véronique Munoz-Dardé, Joseph Schear, Stefan Sienkiewicz, and Tom Sinclair.</p>
 </div>
-<section class="policy"><h2>Policy on AI</h2><p>The situation with AI is evolving very rapidly. I’m interested in the issues it raises, both philosophically and pedagogically. Used appropriately, it can be an incredibly helpful tool. I’m using it increasingly in putting together materials like this reading list. Used <em>in</em>appropriately, to write your essays, say, it may lead to you committing plagiarism, a serious disciplinary matter, and wasting away your time here failing to learn anything. Most students know the difference, and recognise there is no point using AI to take shortcuts when they are going to sit an exam in which they won’t be able to use it anyway. But <u>you</u> may not be sure what’s permissible and what isn’t, never mind what’s helpful and what isn’t. If you use AI in your work, include a short summary of how you use it. We can then talk about it.</p>
-<p>I have used generative AI in producing this and other reading lists as a research, editorial, and general brainstorming tool, both for “grunt work” like HTML coding and copy-editing and more intellectually in helping me hone ideas and sharpen prose. It has vastly improved, but it still makes mistakes, and I often have to reject and correct its outputs. Some of the wording that it generates, e.g. in suggesting reformulations of my prose, inevitably makes it into the final text. I review everything that it produces, however, and make the final decisions about the content that I use. <strong>Responsibility for the final document, including any remaining errors, is mine.</strong></p>
-<p>Generative AI is much better at these tasks than it was, and it is improving all the time. That brings opportunities, but also dangers. AI has been useful to me in writing these reading lists partly because I am a professional philosopher and know the literature: I’m therefore able to make informed judgements about when it goes astray and when it doesn’t. If you use it to avoid having to acquire those skills for yourself, e.g. by getting it to write your essays, you will be missing out on precisely the thing you are here for. Relatedly, watch out when using AI to understand difficult texts. The difficulty of a text is sometimes part of the point of reading it. Reading instead an imperfect and possibly mistaken AI summary of that text defeats that purpose, and deprives you of an opportunity to pick up another of those skills that you are here to acquire. <strong>If you are worried about this, or want to find out more, please do not hesitate to ask me.</strong></p>
-</section>
 <section id="topic-1"><h2><span>1</span>Why Be Moral?</h2>
 <h3>Essay Question</h3><p>Answer <strong>one</strong> of the following questions:</p>
 <ol type="1">
